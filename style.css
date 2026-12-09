@@ -1,0 +1,77 @@
+
+.slogan{
+    height: 65px;
+    width: auto;
+    margin-left: 25px;
+}
+
+.stripe{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 200px;
+    width: auto;
+    margin-top: -70px;
+}
+
+.h3{
+    margin-top: -60px;
+}
+
+.custom-card-img {
+  height: 360px;       
+  object-fit: cover;   
+}
+
+.stripe2{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 45px;
+    width: 250px;
+    margin-top: -10px;
+}
+
+
+.stripe3{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 45px;
+    width: 150px;
+    margin-top: -10px;
+}
+
+
+
+.footer2{
+    height: 250px;
+}
+
+.footer-logo{
+    height: 240px;
+    width: auto;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-text{
+    margin-right: 350px;
+}
+
+.bg-pink {
+  background-color: var(--bs-pink) !important;
+}
+
+.bg-purple{
+    background-color: var(--bs-purple) !important;
+}
+
+.contact{
+    margin-top: -50px;
+}
+
+.form{
+    margin-top: -50px;
+}
