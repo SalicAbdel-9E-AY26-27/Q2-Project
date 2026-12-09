@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Frontpage</title>
+
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body style="overflow-x: hidden; max-width: 100%;" class="d-flex flex-column min-vh-100">
+<main class="flex-grow-1">
+<nav class="navbar navbar-expand-sm navbar-light bg-light sticky-top">
+  <div class="container-fluid border-bottom border-primary border-5">
+    <a class="navbar-brand" href="javascript:void(0)"><img src="https://i.postimg.cc/g00xH6L4/slogan-obmc.webp"
+        class="slogan"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav ms-auto me-3">
+        <li class="nav-item">
+          <li class="nav-item">
+          <a class="nav-link" href="frontpage.html">Home</a>
+        </li>
+          <a class="nav-link" href="courses.html">Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about us.html">About Us</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <button class="btn-primary btn py-2 px-4 rounded-pill me-5" type="button">My Portal</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<main>
+  <br>
+  <h1 class="text-primary fw-bold text-center">Enrollment</h1>
+ <img src="https://i.postimg.cc/BQTyxmFR/obmc-stripe.webp" class="stripe">
+<div class="container bg-primary p-5 text-light rounded bg-opacity-75">
+
+    <form action="" method="post">
+
+        <h2>Student Information</h2>
+        <div class="row">
+
+        <div class="col-md-6">
+        <label for="form-name" class="form-label">First Name:</label> 
+        <input type="text" name="username" id="form-name" placeholder="First Name" class="textinput form-control">
+        </div>
+      
+        <div class="col-md-6">
+        <label for="form-name" class="form-label">Last Name:</label> 
+        <input type="text" name="username" id="form-name" placeholder="Last Name" class="textinput form-control">
+        </div>
+
+        <div class="col-md-4">
+        <label for="sizes">Birth Date:</label>
+        <input type="date" class="form-control" id="nativeDate">
+        </div>    
+        
+        <div class="col-md-4">
+        <label for="sex">Sex:</label>
+        <select name="sex" id="sex" class="form-select">
+        <option>Male</option>
+        <option>Female</option>
+        </select>
+        </div> 
+
+        <div class="col-md-4">
+        <label for="level">Grade Level:</label>
+        <select name="level" id="level" class="form-select">
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+        <option>12</option>
+        </select>
+        </div> 
+
+        </div>
+        <br>
+        <h2>Contact Information</h2>
+        <div class="mb-3">
+        <label for="email" class="form-label">Email Adress:</label>
+        <input type="email" class="form-control" placeholder="Enter Email" name="email">
+        </div>
+        
+        <div class="mb-3">
+        <label for="email" class="form-label">Contact Number:</label>
+        <input type="email" class="form-control" placeholder="Enter Number" name="email">
+        </div>
+
+        <h2>Other Information</h2>
+        <p>Mode Of Learning:</p>
+        <div class="form-check">
+          <label><input type="radio" name="color" value="black" class="form-check-input">Online</label> 
+          </div>
+
+          <div class="form-check">
+          <label><input type="radio" name="color" value="silver" class="form-check-input">Face To Face</label>
+          </div>
+          <br>
+          <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="exampleCheck1">
+          <label class="form-check-label" for="exampleCheck1">I understand that the information provided is true.</label>
+          </div>
+          <br>
+          <div class="d-flex justify-content-center">
+          <button type="submit" class="btn btn-light text-primary col-md-12">Submit</button>
+          </div>
+</main>
+<br>
+<br>
+<br>
+<div class="bg-light border-5 border-subtle border-top row">
+    <div class="image-container col-8">
+     <img src="https://i.postimg.cc/2SGSYTg8/footer-logo.webp" class="footer-logo">
+     </div>
+
+     <div class="col-md-2 text-start text-dark pt-2">
+     <p class="fs-5 me-5 pt-2 fw-semibold">Locations</p>
+      <ul class="navbar-nav me-5 mb-0 lh-1">
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)"><u>Angeles City, Pampanga</u></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)"><u>Fairview, Quezon City</u></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)"><u>Greenhills, Sanjuan City</u></a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)"><u>B.F. Homes, Las Pinas City</u></a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)"><u>Sta. Ana, Manila City</u></a>
+        </li>
+      </ul>
+     </div>
+
+     <div class="col-md-2 text-start pt-2">
+     <p class="text-dark fs-5 me-5 pt-2 fw-semibold">Contacts</p>
+        <span>+63 287229720 to 26</span>
+      <ul class="navbar-nav me-5 mb-0 lh-1">
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)"><u>info@obmontessori.edu.ph</u></a>
+        </li>
+      </ul>
+     </div>
+</div>
+
+<footer class="footer mt-auto py-3 text-center bg-primary">
+  <div class="container">
+    <span class="text-light fw-bold">© 2026 O.B. Montessori Center. All rights reserved.</span>
+  </div>
+</footer>
+</body>
